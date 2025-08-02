@@ -1,0 +1,68 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#root{
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+.cont{
+  margin-top: 20px;
+  width: 300px;
+  color: black;
+  overflow-y: scroll;
+  min-height: 250px;
+  overflow-y: scroll;
+  border: 2px solid white;
+  background-color: papayawhip;
+  border-radius: 5px;
+}
+.search{
+  width: 100%;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+input{
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+.add{
+  padding: 0 15px;  
+  outline: none;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: rgb(109, 168, 21);
+  color: white;
+}
+.add:hover{
+  background-color: greenyellow;
+  color: black;
+}
+.itemCont{
+  width: 100%;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+.delete{
+  padding: 5px 8px;  
+  outline: none;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+}
+.delete:hover{
+  background-color: crimson;
+  color: black;
+}
